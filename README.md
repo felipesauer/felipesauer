@@ -1,6 +1,8 @@
 # Felipe Sauer · Full Stack Developer
 
-**Open to Full Stack opportunities (remote).** Portuguese · Let's talk on [LinkedIn](https://www.linkedin.com/in/felipe-sauer/).
+**English** · [Português](README.pt-BR.md)
+
+**Open to Full Stack opportunities (remote).** Based in Brazil (UTC-3) · Let's talk on [LinkedIn](https://www.linkedin.com/in/felipe-sauer/).
 
 ## `$ whoami`
 
@@ -11,7 +13,8 @@ I'm a **Full Stack Developer** who ships **libraries with zero production depend
 ## `$ ls projects/`
 
 - **[mnema](https://github.com/mnema-work/mnema)** — signed, append-only decision records for AI coding agents. CLI and MCP server, plugins for Claude Code, Codex, Copilot CLI, Gemini CLI and more, and an independent Python verifier. *TypeScript*
-- **[monitor-sefaz](https://github.com/felipesauer/monitor-sefaz)** — status page for Brazil's electronic invoice web services: 162 services (NF-e, NFC-e, CT-e, MDF-e, DC-e, BP-e across 27 states), multi-source consensus, uptime history and alerts on Discord, Slack and Telegram. Runs as a static site with no server. [Live dashboard →](https://felipesauer.github.io/monitor-sefaz/) *TypeScript · React · Cloudflare Workers*
+- **[monitor-sefaz](https://github.com/felipesauer/monitor-sefaz)** — status page for Brazil's electronic invoice web services: 216 services (NF-e, NFC-e, CT-e, MDF-e, DC-e, BP-e, NFCom and NF3e across all 27 states), multi-source consensus, uptime history and alerts on Discord, Slack and Telegram. Runs as a static site with no server. [Live dashboard →](https://felipesauer.github.io/monitor-sefaz/) *TypeScript · React · Cloudflare Workers*
+- **[notagrafo](https://github.com/felipesauer/notagrafo)** — processes Brazilian NF-e v4.00 invoices into a Neo4j graph: XSD validation against the official schemas, queues, REST API and dashboard. Published as npm packages and Docker images. *TypeScript · Neo4j · Fastify · React*
 - **[safeaccess-identum](https://github.com/felipesauer/safeaccess-identum)** — Brazilian document validation: CPF, CNPJ (including the alphanumeric format), IE for all 27 states, PIX keys and more. One set of parity vectors for both languages. *PHP · TypeScript*
 - **[safeaccess-inline](https://github.com/felipesauer/safeaccess-inline)** — safe queries over untrusted JSON, YAML, XML, TOML and more, with security checks on by default and immutable writes. *PHP · TypeScript*
 
