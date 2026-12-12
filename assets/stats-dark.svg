@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="312" viewBox="0 0 840 312" role="img" aria-label="GitHub stats: 7 public repos, 35 stars, top language TypeScript">
+<rect x="0.5" y="0.5" width="839" height="311" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="28" y="34" font-size="15" fill="#39d353" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">$ <tspan fill="#e6edf3">stats</tspan></text>
+<text x="28" y="60" font-size="13" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">7 public repos · 35 stars · 9 languages</text>
+<text x="28" y="90" font-size="12" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Languages, each repo counting the same</text>
+<clipPath id="bar"><rect x="28" y="102" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="28.00" y="102" width="675.88" height="10" fill="#3178c6"/><rect x="703.88" y="102" width="96.84" height="10" fill="#4f5d95"/><rect x="800.72" y="102" width="6.16" height="10" fill="#f1e05a"/><rect x="806.88" y="102" width="5.12" height="10" fill="#8b949e"/></g>
+<circle cx="33" cy="132" r="5" fill="#3178c6"/>
+<text x="46" y="136" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TypeScript</text>
+<text x="200" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">86.2%</text>
+<circle cx="229" cy="132" r="5" fill="#4f5d95"/>
+<text x="242" y="136" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">PHP</text>
+<text x="396" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">12.4%</text>
+<circle cx="425" cy="132" r="5" fill="#f1e05a"/>
+<text x="438" y="136" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">JavaScript</text>
+<text x="592" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">0.8%</text>
+<circle cx="621" cy="132" r="5" fill="#8b949e"/>
+<text x="634" y="136" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Other</text>
+<text x="788" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">0.7%</text>
+<text x="28" y="174" font-size="12" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Stars by project</text>
+<text x="28" y="196" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">monitor-sefaz</text>
+<rect x="228" y="186" width="536" height="10" rx="5" fill="#21262d"/>
+<rect x="228" y="186" width="536.00" height="10" rx="5" fill="#39d353"/>
+<text x="812" y="196" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">21</text>
+<text x="28" y="218" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">mnema</text>
+<rect x="228" y="208" width="536" height="10" rx="5" fill="#21262d"/>
+<rect x="228" y="208" width="127.62" height="10" rx="5" fill="#39d353"/>
+<text x="812" y="218" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">5</text>
+<text x="28" y="240" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">notagrafo</text>
+<rect x="228" y="230" width="536" height="10" rx="5" fill="#21262d"/>
+<rect x="228" y="230" width="76.57" height="10" rx="5" fill="#39d353"/>
+<text x="812" y="240" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+<text x="28" y="262" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">safeaccess-identum</text>
+<rect x="228" y="252" width="536" height="10" rx="5" fill="#21262d"/>
+<rect x="228" y="252" width="76.57" height="10" rx="5" fill="#39d353"/>
+<text x="812" y="262" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+<text x="28" y="284" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">safeaccess-inline</text>
+<rect x="228" y="274" width="536" height="10" rx="5" fill="#21262d"/>
+<rect x="228" y="274" width="76.57" height="10" rx="5" fill="#39d353"/>
+<text x="812" y="284" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+</svg>
