@@ -65,7 +65,7 @@ const THEMES = {
 };
 
 function render(s, t) {
-  const W = 540, X = 24, BW = W - X * 2;
+  const W = 840, X = 28, BW = W - X * 2, COLS = 4;
   const font = `font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"`;
   const parts = [];
   let y = 34;
@@ -85,18 +85,18 @@ function render(s, t) {
   });
   parts.push(`<clipPath id="bar"><rect x="${X}" y="${y}" width="${BW}" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">${segs.join('')}</g>`);
   y += 34;
-  const colW = BW / 2;
+  const colW = BW / COLS;
   s.langs.forEach((l, i) => {
-    const cx = X + (i % 2) * colW, cy = y + Math.floor(i / 2) * 22;
+    const cx = X + (i % COLS) * colW, cy = y + Math.floor(i / COLS) * 22;
     parts.push(`<circle cx="${cx + 5}" cy="${cy - 4}" r="5" fill="${COLORS[l.name] ?? COLORS.Other}"/>`);
     parts.push(`<text x="${cx + 18}" y="${cy}" font-size="12" fill="${t.text}" ${font}>${esc(l.name)}</text>`);
     parts.push(`<text x="${cx + colW - 24}" y="${cy}" font-size="12" fill="${t.muted}" text-anchor="end" ${font}>${l.pct.toFixed(1)}%</text>`);
   });
-  y += Math.ceil(s.langs.length / 2) * 22 + 16;
+  y += Math.ceil(s.langs.length / COLS) * 22 + 16;
   parts.push(`<text x="${X}" y="${y}" font-size="12" fill="${t.muted}" ${font}>Stars by project</text>`);
   y += 22;
   const max = Math.max(1, ...s.projects.map((p) => p.stars));
-  const labelW = 180, barMax = BW - labelW - 40;
+  const labelW = 200, barMax = BW - labelW - 48;
   for (const p of s.projects) {
     const w = Math.max(4, (p.stars / max) * barMax);
     parts.push(`<text x="${X}" y="${y}" font-size="12" fill="${t.text}" ${font}>${esc(p.name)}</text>`);
