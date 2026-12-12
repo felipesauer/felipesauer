@@ -1,4 +1,4 @@
-# Felipe Sauer · Full Stack Developer
+<h1 align="center">Felipe Sauer · Full Stack Developer</h1>
 
 <p align="center">
   <a href="README.md"><img alt="English" src="https://img.shields.io/badge/English-39D353?style=for-the-badge&logo=googletranslate&logoColor=0D1117"></a>
@@ -11,7 +11,7 @@
   <a href="https://github.com/felipesauer?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/felipesauer?style=for-the-badge&logo=github&label=Followers&color=0D1117&labelColor=0D1117"></a>
 </p>
 
-**Open to Full Stack opportunities (remote).** Based in Brazil (UTC-3) · Let's talk on [LinkedIn](https://www.linkedin.com/in/felipe-sauer/).
+<p align="center"><strong>Open to Full Stack opportunities (remote).</strong> Based in Brazil (UTC-3) · Let's talk on <a href="https://www.linkedin.com/in/felipe-sauer/">LinkedIn</a>.</p>
 
 ## `$ whoami`
 
