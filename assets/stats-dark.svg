@@ -3,7 +3,7 @@
 <text x="28" y="34" font-size="15" fill="#39d353" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">$ <tspan fill="#e6edf3">stats</tspan></text>
 <text x="28" y="60" font-size="13" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">7 public repos · 35 stars · 9 languages</text>
 <text x="28" y="90" font-size="12" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Languages, each repo counting the same</text>
-<clipPath id="bar"><rect x="28" y="102" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="28.00" y="102" width="673.20" height="10" fill="#3178c6"/><rect x="701.20" y="102" width="96.84" height="10" fill="#4f5d95"/><rect x="798.04" y="102" width="8.84" height="10" fill="#f1e05a"/><rect x="806.88" y="102" width="5.12" height="10" fill="#8b949e"/></g>
+<clipPath id="bar"><rect x="28" y="102" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="28.00" y="102" width="673.31" height="10" fill="#3178c6"/><rect x="701.31" y="102" width="96.84" height="10" fill="#4f5d95"/><rect x="798.15" y="102" width="8.79" height="10" fill="#f1e05a"/><rect x="806.94" y="102" width="5.06" height="10" fill="#8b949e"/></g>
 <circle cx="33" cy="132" r="5" fill="#3178c6"/>
 <text x="46" y="136" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TypeScript</text>
 <text x="200" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">85.9%</text>
@@ -15,7 +15,7 @@
 <text x="592" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">1.1%</text>
 <circle cx="621" cy="132" r="5" fill="#8b949e"/>
 <text x="634" y="136" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Other</text>
-<text x="788" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">0.7%</text>
+<text x="788" y="136" font-size="12" fill="#8b949e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">0.6%</text>
 <text x="28" y="174" font-size="12" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Stars by project</text>
 <text x="28" y="196" font-size="12" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">monitor-sefaz</text>
 <rect x="228" y="186" width="536" height="10" rx="5" fill="#21262d"/>
