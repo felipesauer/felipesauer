@@ -8,13 +8,21 @@ on:
     branches: [main]
     paths:
       - scripts/stats.mjs
+      - scripts/llms.mjs
+      - README.md
+      - .github/workflows/stats.yml
+  # On a pull request the cards and llms.txt are rendered as a check, not committed.
+  pull_request:
+    paths:
+      - scripts/stats.mjs
+      - scripts/llms.mjs
       - .github/workflows/stats.yml
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-stats
+  group: profile-stats-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: true
 
 jobs:
@@ -29,14 +37,22 @@ jobs:
         run: node scripts/stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render llms.txt
+        run: node scripts/llms.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Show llms.txt
+        if: github.event_name == 'pull_request'
+        run: cat llms.txt
       - name: Commit if changed
+        if: github.event_name != 'pull_request'
         run: |
-          if git diff --quiet -- assets; then
-            echo "Stats unchanged."
+          if [ -z "$(git status --porcelain -- assets llms.txt)" ]; then
+            echo "Stats and llms.txt unchanged."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898333+github-actions[bot]@users.noreply.github.com'
-          git add assets
-          git commit -m 'chore(assets): update profile stats'
+          git add assets llms.txt
+          git commit -m 'chore: update profile stats and llms.txt'
           git push
