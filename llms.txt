@@ -1,0 +1,25 @@
+# Felipe Sauer
+
+> I'm a Full Stack Developer who ships libraries with zero production dependencies and identical APIs across PHP and TypeScript, held together by shared test vectors and mutation testing. I work end to end: data modeling, API, interface and what the user sees. Strict typing, automated tests and max-level static analysis are not extras here, they are the default.
+
+- Role: Full Stack Developer
+- GitHub: https://github.com/felipesauer
+- LinkedIn: https://www.linkedin.com/in/felipe-sauer/
+- Projects site: https://felipesauer.github.io/
+
+## Projects
+
+- [mnema](https://mnema.work/): Signed, append-only decision records for AI coding agents: an MCP server and CLI that hand your team's decisions to Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode and other MCP hosts, hold the edits a rule governs where the host's hooks allow, and let anyone verify the record offline. Source: https://github.com/mnema-work/mnema
+- [monitor-sefaz](https://felipesauer.github.io/monitor-sefaz/): A SEFAZ está fora do ar? Monitor open-source de disponibilidade dos webservices de NF-e, NFC-e, CT-e, MDF-e, DC-e, BP-e, NFCom e NF3e nas 27 UFs | status ao vivo, histórico de uptime e alertas, sem certificado digital. Source: https://github.com/felipesauer/monitor-sefaz
+- [notagrafo](https://www.npmjs.com/org/notagrafo): Processa e analisa NF-e v4.00 como um grafo no Neo4j — validação XSD, filas, API REST e dashboard. Bibliotecas no npm (@notagrafo/*) e imagens Docker. Source: https://github.com/felipesauer/notagrafo
+- [safeaccess-identum](https://github.com/felipesauer/safeaccess-identum): Validates Brazilian documents — CPF, CNPJ, CNH, CEP, CNS, PIS, IE (all 27 states), RENAVAM, Mercosul Plate, and Voter Title. PHP 8.2+ and TypeScript, identical API, zero production dependencies.
+- [safeaccess-inline](https://github.com/felipesauer/safeaccess-inline): Dual-language library for safe nested data access with dot notation in PHP & TypeScript — JSON, YAML, XML, INI, ENV, NDJSON with built-in security, immutable writes, and cross-language parity.
+
+## Project docs for LLMs
+
+- [mnema llms.txt](https://mnema.work/llms.txt)
+
+## Other repositories
+
+- [restful-sales-api-course](https://www.udemy.com/course/api-restful-de-vendas/): Study project from the Udemy course "API RESTful de Vendas": a sales REST API with users, customers, products and orders, built with Node.js, TypeScript, Express, TypeORM, PostgreSQL and Redis. Source: https://github.com/felipesauer/restful-sales-api-course
+- [simple-service-mail](https://github.com/felipesauer/simple-service-mail): Study project: a Node.js + TypeScript worker that consumes RabbitMQ queues and sends emails with Nodemailer.
