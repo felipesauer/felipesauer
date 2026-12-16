@@ -43,6 +43,14 @@ async function findLlms(homepage) {
   }
 }
 
+/** A repo with GitHub Pages and no homepage set is served at <owner>.github.io/<repo>/. */
+export function siteOf(r) {
+  if (r.homepage) return r.homepage;
+  if (!r.has_pages) return '';
+  const [owner, name] = r.full_name.split('/');
+  return `https://${owner.toLowerCase()}.github.io/${name}/`;
+}
+
 async function collect() {
   const owned = await gh(`users/${USER}/repos?type=owner&per_page=100`);
   const extra = await Promise.all(EXTRA.map((full) => gh(`repos/${full}`)));
@@ -50,14 +58,17 @@ async function collect() {
     (r) => !r.fork && !r.archived && !r.private && !EXCLUDE.has(r.full_name.toLowerCase()),
   );
   return Promise.all(
-    repos.map(async (r) => ({
-      name: r.name,
-      fullName: r.full_name,
-      url: r.html_url,
-      description: r.description ?? '',
-      homepage: r.homepage || '',
-      llms: await findLlms(r.homepage),
-    })),
+    repos.map(async (r) => {
+      const homepage = siteOf(r);
+      return {
+        name: r.name,
+        fullName: r.full_name,
+        url: r.html_url,
+        description: r.description ?? '',
+        homepage,
+        llms: await findLlms(homepage),
+      };
+    }),
   );
 }
 
