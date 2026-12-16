@@ -3,7 +3,7 @@
 <text x="28" y="34" font-size="15" fill="#1a7f37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">$ <tspan fill="#1f2328">stats</tspan></text>
 <text x="28" y="60" font-size="13" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">7 public repos · 38 stars · 10 languages</text>
 <text x="28" y="90" font-size="12" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Languages, each repo counting the same</text>
-<clipPath id="bar"><rect x="28" y="102" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="28.00" y="102" width="671.91" height="10" fill="#3178c6"/><rect x="699.91" y="102" width="93.86" height="10" fill="#4f5d95"/><rect x="793.77" y="102" width="11.05" height="10" fill="#f1e05a"/><rect x="804.82" y="102" width="7.18" height="10" fill="#8b949e"/></g>
+<clipPath id="bar"><rect x="28" y="102" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="28.00" y="102" width="671.96" height="10" fill="#3178c6"/><rect x="699.96" y="102" width="93.86" height="10" fill="#4f5d95"/><rect x="793.82" y="102" width="11.01" height="10" fill="#f1e05a"/><rect x="804.84" y="102" width="7.16" height="10" fill="#8b949e"/></g>
 <circle cx="33" cy="132" r="5" fill="#3178c6"/>
 <text x="46" y="136" font-size="12" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TypeScript</text>
 <text x="200" y="136" font-size="12" fill="#59636e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">85.7%</text>
