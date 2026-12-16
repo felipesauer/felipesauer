@@ -12,14 +12,16 @@
 - [mnema](https://mnema.work/): Signed, append-only decision records for AI coding agents: an MCP server and CLI that hand your team's decisions to Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode and other MCP hosts, hold the edits a rule governs where the host's hooks allow, and let anyone verify the record offline. Source: https://github.com/mnema-work/mnema
 - [monitor-sefaz](https://felipesauer.github.io/monitor-sefaz/): A SEFAZ está fora do ar? Monitor open-source de disponibilidade dos webservices de NF-e, NFC-e, CT-e, MDF-e, DC-e, BP-e, NFCom e NF3e nas 27 UFs | status ao vivo, histórico de uptime e alertas, sem certificado digital. Source: https://github.com/felipesauer/monitor-sefaz
 - [notagrafo](https://felipesauer.github.io/notagrafo/): Documentos fiscais eletrônicos em grafo: lê NF-e, NFC-e, CT-e, MDF-e e NFS-e, descobre as ligações entre eles e mostra tudo num painel. Demo no navegador, API, worker e bibliotecas no npm (@notagrafo/*). Source: https://github.com/felipesauer/notagrafo
-- [safeaccess-identum](https://github.com/felipesauer/safeaccess-identum): Validates Brazilian documents — CPF, CNPJ, CNH, CEP, CNS, PIS, IE (all 27 states), RENAVAM, Mercosul Plate, and Voter Title. PHP 8.2+ and TypeScript, identical API, zero production dependencies.
-- [safeaccess-inline](https://github.com/felipesauer/safeaccess-inline): Dual-language library for safe nested data access with dot notation in PHP & TypeScript — JSON, YAML, XML, INI, ENV, NDJSON with built-in security, immutable writes, and cross-language parity.
+- [safeaccess-identum](https://felipesauer.github.io/safeaccess-identum/): Validates Brazilian documents: CPF, CNPJ, CNH, CEP, CNS, PIS, IE (all 27 states), RENAVAM, Mercosul plate, voter title, payment card, PIX key and civil-registry certificate. PHP 8.2+ and TypeScript, identical API, zero production dependencies. Source: https://github.com/felipesauer/safeaccess-identum
+- [safeaccess-inline](https://felipesauer.github.io/safeaccess-inline/): Dual-language library for safe nested data access with dot notation in PHP & TypeScript: JSON, YAML, TOML, XML, INI, ENV, NDJSON and CSV, with built-in security, immutable writes and cross-language parity. Source: https://github.com/felipesauer/safeaccess-inline
 
 ## Project docs for LLMs
 
 - [mnema llms.txt](https://mnema.work/llms.txt)
 - [monitor-sefaz llms.txt](https://felipesauer.github.io/monitor-sefaz/llms.txt)
 - [notagrafo llms.txt](https://felipesauer.github.io/notagrafo/llms.txt)
+- [safeaccess-identum llms.txt](https://felipesauer.github.io/safeaccess-identum/llms.txt)
+- [safeaccess-inline llms.txt](https://felipesauer.github.io/safeaccess-inline/llms.txt)
 
 ## Other repositories
 
