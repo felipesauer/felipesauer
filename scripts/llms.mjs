@@ -7,7 +7,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
 const USER = process.env.STATS_USER ?? 'felipesauer';
-const EXTRA = (process.env.EXTRA_REPOS ?? 'mnema-work/mnema').split(',').map((s) => s.trim()).filter(Boolean);
+const EXTRA = (process.env.EXTRA_REPOS ?? 'mnema-work/mnema,capibr/br').split(',').map((s) => s.trim()).filter(Boolean);
 const EXCLUDE = new Set((process.env.EXCLUDE_REPOS ?? `${USER}/${USER},${USER}/${USER}.github.io`).split(',').map((s) => s.trim().toLowerCase()));
 const TOKEN = process.env.GITHUB_TOKEN;
 const OUT = process.env.LLMS_FILE ?? 'llms.txt';
