@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/felipe-sauer/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://capibr.github.io"><img alt="Capibr" src="https://img.shields.io/badge/Capibr-0E2A1B?style=for-the-badge&logo=github&logoColor=39D353"></a>
   <a href="https://mnema.work/"><img alt="mnema.work" src="https://img.shields.io/badge/mnema.work-0D1117?style=for-the-badge&logo=googlechrome&logoColor=39D353"></a>
   <a href="https://github.com/felipesauer?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/felipesauer?style=for-the-badge&logo=github&label=Followers&color=0D1117&labelColor=0D1117"></a>
 </p>
@@ -20,22 +19,12 @@ Sou um **Desenvolvedor Full Stack** que publica **bibliotecas sem dependências 
 
 **Uso agentes de código todos os dias e reviso tudo o que eles entregam.** A ferramenta muda, o julgamento não: arquitetura, modelagem e revisão continuam sendo trabalho de engenharia. Por isso criei o [mnema](https://github.com/mnema-work/mnema): um registro assinado das decisões por trás do trabalho de agentes de IA, entregue a cada sessão e aplicado no momento da edição.
 
-## `$ ls orgs/`
-
-<p align="center">
-  <a href="https://github.com/capibr"><img alt="Capibr no GitHub" src="https://img.shields.io/badge/github.com%2Fcapibr-0E2A1B?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.npmjs.com/org/capibr"><img alt="npm @capibr" src="https://img.shields.io/badge/npm-%40capibr-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
-  <a href="https://capibr.github.io"><img alt="capibr.github.io" src="https://img.shields.io/badge/capibr.github.io-1F9D55?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-</p>
-
-Criei e mantenho a **[Capibr](https://github.com/capibr)**, uma organização open source de ferramentas que só fazem sentido no Brasil. A primeira versão traz 29 bibliotecas em cada uma das quatro linguagens, uma linha de comando e ferramentas online que rodam o mesmo código no navegador.
-
 ## `$ ls projects/`
 
-- **[capibr](https://github.com/capibr/br)**: bibliotecas open source para o que só existe no Brasil, com a mesma API em TypeScript, PHP, Python e Java. CPF, CNPJ alfanumérico, IE das 27 UFs, PIX, boleto, chave de NF-e, feriados e mais, 29 pacotes em cada uma das quatro linguagens, offline e sem dependências de terceiros. Todas as implementações rodam os mesmos casos de teste, com 100% de cobertura e 100% nos testes de mutação. [Site e ferramentas online →](https://capibr.github.io) *TypeScript · PHP · Python · Java*
 - **[mnema](https://github.com/mnema-work/mnema)**: registros de decisão assinados e só de acréscimo para agentes de código de IA. CLI e servidor MCP, plugins para Claude Code, Codex, Copilot CLI, Gemini CLI e outros, e um verificador independente em Python. *TypeScript*
 - **[monitor-sefaz](https://github.com/felipesauer/monitor-sefaz)**: status page dos webservices de documentos fiscais eletrônicos do Brasil: 216 serviços (NF-e, NFC-e, CT-e, MDF-e, DC-e, BP-e, NFCom e NF3e nas 27 UFs), consenso entre várias fontes, histórico de uptime e alertas no Discord, Slack e Telegram. Roda como site estático, sem servidor. [Dashboard ao vivo →](https://felipesauer.github.io/monitor-sefaz/) *TypeScript · React · Cloudflare Workers*
 - **[notagrafo](https://github.com/felipesauer/notagrafo)**: documentos fiscais eletrônicos em grafo. Lê NF-e, NFC-e, CT-e, MDF-e e NFS-e, descobre as ligações entre eles (a nota que o CT-e transporta, o MDF-e da viagem, a devolução) e mostra a cadeia inteira num painel. Demo no navegador sem servidor, além de API Fastify, worker com Neo4j e pacotes no npm. [Demo ao vivo →](https://felipesauer.github.io/notagrafo/) *TypeScript · Neo4j · Fastify · React*
+- **[capibr](https://github.com/capibr/br)**: bibliotecas de documentos brasileiros (CPF, CNPJ, PIX, boleto e mais) com a mesma API em TypeScript, PHP, Python e Java. *TypeScript · PHP · Python · Java*
 
 ## `$ stats`
 
@@ -75,4 +64,4 @@ Criei e mantenho a **[Capibr](https://github.com/capibr)**, uma organização op
 
 - Paridade real entre TypeScript, PHP, Python e Java, comprovada pelos mesmos casos de teste em todas as linguagens
 - Tornar o trabalho de agentes de IA auditável, revisável e reversível
-- Ferramentas para fluxos fiscais e de documentos brasileiros em que as equipes possam confiar, a começar pela [Capibr](https://github.com/capibr)
+- Ferramentas para fluxos fiscais e de documentos brasileiros em que as equipes possam confiar
